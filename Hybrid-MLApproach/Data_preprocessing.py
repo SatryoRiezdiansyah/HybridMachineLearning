@@ -6,8 +6,10 @@ from Data_cleaning import load_and_clean_data
 COLS_TO_DROP = [
     'What is your current CGPA?',
     'Performance_Class',
-    'Current Semester',  # r = 0.903 dengan Credit & r = 0.834 dengan Admission year
-    'H.S.C passing year',  # r = 0.782 dengan University Admission year
+    # Kandidat redundansi dari screening Pearson pada Correlation_analysis.py
+    # (ambang adaptasi |r| >= 0.75; verifikasi lewat laporan hasil aktual).
+    'Current Semester',
+    'H.S.C passing year',
 ]
 
 FREE_TEXT_COLS = [
